@@ -1,0 +1,30 @@
+# ============================================================================
+# AI Engineering Assignment - Python Dependencies
+# ============================================================================
+# This file contains the essential dependencies for the assignment phases.
+# Install with: pip install -r requirements.txt
+
+# Core LLM & LangChain (using Groq)
+langchain>=0.1.0
+langchain-core>=0.1.16
+langchain-groq>=0.1.0
+langgraph>=0.0.27
+
+# Vector Embeddings & Search
+sentence-transformers>=2.2.0
+faiss-cpu>=1.7.4
+
+# Web Server
+fastapi>=0.104.0
+uvicorn[standard]>=0.24.0
+python-multipart>=0.0.6
+
+# Utilities
+numpy>=1.24.0
+python-dotenv>=1.0.0
+requests>=2.31.0
+
+# Optional: For extended features
+# faiss-gpu  # GPU acceleration (instead of faiss-cpu)
+# ollama     # For local LLM
+# openai     # For OpenAI API

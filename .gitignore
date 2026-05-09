@@ -1,0 +1,149 @@
+# Python Virtual Environment
+venv/
+env/
+ENV/
+.venv
+*.pyc
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Node.js / Frontend
+node_modules/
+package-lock.json
+yarn.lock
+.next/
+out/
+.nuxt/
+dist/
+build/
+
+# IDE / Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+.env.local
+.env.*.local
+*.sublime-project
+*.sublime-workspace
+.jetbrains.ide
+
+# Environment Variables
+.env
+.env.local
+.env.*.local
+*.key
+*.pem
+
+# OS
+.DS_Store
+Thumbs.db
+*.log
+logs/
+
+# Application Data
+data/
+cache/
+*.db
+*.sqlite
+*.sqlite3
+uploads/
+temp/
+tmp/
+
+# Secrets and Credentials
+secrets.json
+credentials.json
+tokens.json
+.aws/
+.gcloud/
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+.hypothesis/
+
+# Docker
+docker-compose.override.yml
+.dockerignore
+
+# Git
+.git/
+.gitattributes
+
+# Misc
+*.bak
+*.orig
+.swp
+.swo
+*.swn
+.svn
+.vagrant
+Vagrantfile
+
+# VS Code
+.vscode/
+*.code-workspace
+
+# Large Files
+*.zip
+*.tar
+*.tar.gz
+*.rar
+
+# Jupyter
+.ipynb_checkpoints
+*.ipynb
+
+# Local development
+local_settings.py
+manage.py
+
+# Groq/LLM API Keys
+GROQ_API_KEY
+OPENAI_API_KEY
+API_KEY
+
+# Debate/Thread Data
+active_debates.json
+thread_data.json
+
+# Vector Database
+*.faiss
+*.pkl
+metadata.pkl
+
+# Logs
+*.log
+logs/
+
+# OS specific
+.DS_Store
+.AppleDouble
+.LSOverride
+Thumbs.db
